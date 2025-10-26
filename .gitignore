@@ -1,0 +1,7 @@
+.venv
+.env
+logs
+
+# python
+__pycache__
+*.egg-info

@@ -6,6 +6,14 @@ build-backend = "setuptools.build_meta"
 name = "somebot"
 version = "0.1"
 dependencies = [
+    "dotenv",
+    "openai",
+    "discord.py",
+    "aiofiles",
+    "torch",
+    "transformers",
+    "numpy<2",
+    "faiss-cpu",
 ]
 
 [tool.setuptools.packages.find]
